@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8dce8">
+<title>Кристина — маленький мир большой души</title>
+<style>
+:root{--pink:#f5c7d9;--pink2:#fbeaf0;--hot:#c85d86;--ink:#211820;--muted:#76636d;--gold:#c7a46a;--paper:#fffafc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;z-index:0;background-image:radial-gradient(#c98ba4 .7px,transparent .7px);background-size:18px 18px}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--hot);z-index:20}
+nav{position:fixed;z-index:15;top:12px;left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:520px;padding:10px 15px;border:1px solid #ffffffb8;border-radius:30px;background:#fffaf0d9;backdrop-filter:blur(14px);display:flex;justify-content:space-between;align-items:center;box-shadow:0 8px 30px #7e4a5b12;font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+nav a{color:var(--ink);text-decoration:none}
+.hero{min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:100px 24px 65px;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#fff 0%,#fbe8ef 43%,#efc3d4 100%)}
+.hero:after{content:"";position:absolute;width: min(88vw,440px);height:min(88vw,440px);border:1px solid #fff9;border-radius:50%;box-shadow:0 0 0 18px #ffffff20,0 0 0 42px #ffffff18;top:50%;left:50%;transform:translate(-50%,-50%)}
+.hero-inner{position:relative;z-index:2;max-width:600px}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#956274}
+h1{font-size:clamp(48px,13vw,86px);line-height:.98;font-weight:400;margin:22px 0 18px;letter-spacing:-.055em}
+h1 em{color:var(--hot);font-style:italic}
+.hero p{font-size:17px;line-height:1.7;color:#735b67;max-width:390px;margin:0 auto 30px}
+.btn{border:0;background:var(--ink);color:white;border-radius:40px;padding:16px 25px;font:12px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:12px;cursor:pointer;box-shadow:0 12px 25px #2b17241c;transition:.3s}
+.btn:active{transform:scale(.97)}.scroll-hint{position:absolute;bottom:28px;left:0;right:0;font:10px Arial,sans-serif;letter-spacing:.2em;color:#946b7b}
+.ornament{position:absolute;color:#fff;font-size:clamp(24px,7vw,45px);opacity:.8;animation:float 6s ease-in-out infinite}.o1{top:18%;left:10%}.o2{right:9%;top:25%;animation-delay:1s}.o3{bottom:17%;left:15%;animation-delay:2s}.o4{bottom:20%;right:13%;animation-delay:3s}
+@keyframes float{50%{transform:translateY(-13px) rotate(8deg)}}
+section{position:relative;z-index:1;padding:95px 22px;max-width:850px;margin:auto}
+.section-head{text-align:center;margin:0 auto 42px;max-width:540px}
+.kicker{font:10px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--hot)}
+h2{font-size:clamp(34px,9vw,54px);font-weight:400;line-height:1.08;letter-spacing:-.035em;margin:14px 0}
+.section-head p{font-size:16px;line-height:1.75;color:var(--muted)}
+.card{background:#fff;border:1px solid #f1dce5;border-radius:24px;overflow:hidden;box-shadow:0 15px 45px #69334a0d}
+.card-content{padding:25px 24px 28px}
+.card h3{font-size:27px;font-weight:400;margin:5px 0 10px}
+.card p{font-size:15px;line-height:1.75;color:var(--muted);margin:0}
+.card-tag{font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--hot)}
+.grid{display:grid;grid-template-columns:1fr;gap:17px}
+.art{height:190px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#f9e4ec,#f0c4d6)}
+.art.dark{background:radial-gradient(circle at 50% 40%,#55404c,#1c171d 70%);color:#f7dbe7}
+.art.gold{background:linear-gradient(135deg,#f7e9db,#e8c7ad)}
+.art .symbol{font-size:76px;filter:drop-shadow(0 10px 12px #57304720);animation:float 5s ease-in-out infinite}
+.art:before,.art:after{content:"";position:absolute;border:1px solid #ffffff8a;border-radius:50%;width:160px;height:160px}
+.art:after{width:210px;height:210px}
+.quote{margin:55px auto;padding:36px 24px;text-align:center;border-top:1px solid #e9c9d6;border-bottom:1px solid #e9c9d6;max-width:620px}
+.quote p{font-size:clamp(23px,6vw,34px);line-height:1.4;font-style:italic;margin:0}
+.quote span{display:block;margin-top:18px;font:10px Arial,sans-serif;letter-spacing:.22em;color:var(--hot);text-transform:uppercase}
+.traits{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:25px}
+.trait{padding:12px 17px;border:1px solid #e9c8d5;border-radius:30px;background:#fff9fc;font-size:14px;color:#765365}
+.flag{display:inline-flex;flex-direction:column;width:38px;height:25px;border-radius:3px;overflow:hidden;vertical-align:middle;box-shadow:0 2px 8px #0002;margin:0 5px}
+.flag i{height:33.333%;display:block}.flag i:nth-child(1){background:#fff}.flag i:nth-child(2){background:#2454a6}.flag i:nth-child(3){background:#d52b35}
+.box-section{background:linear-gradient(180deg,#fff8fb,#f7dce7);max-width:none;padding-left:22px;padding-right:22px}
+.box-wrap{max-width:760px;margin:auto}
+.tin{background:linear-gradient(145deg,#f4c3d6,#d88eac);border:7px solid #e9b2c9;border-radius:25px;padding:13px;box-shadow:0 25px 55px #9c526b30;transform:rotate(-1deg)}
+.tin-inner{border:1px solid #fff9;border-radius:15px;padding:20px;background:#f9e2eb}
+.tin-title{text-align:center;font-size:26px;font-style:italic;margin:4px 0 20px}
+.tin-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tin-item{min-height:115px;background:#fff9;border:1px solid #fff;border-radius:13px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px 7px}
+.tin-item b{font-size:31px;font-weight:400}.tin-item span{font:10px Arial,sans-serif;letter-spacing:.08em;color:#755765;margin-top:8px}
+.message{background:#241b22;color:#fff5f8;border-radius:25px;padding:34px 25px;text-align:center;position:relative;overflow:hidden}
+.message:before{content:"✿";position:absolute;font-size:150px;color:#ffffff08;top:-55px;right:-20px}
+.message h2{font-size:38px}.message p{font-size:16px;line-height:1.85;color:#ead7df;position:relative}
+footer{text-align:center;padding:35px 20px 55px;color:#997e8b;font:10px Arial,sans-serif;letter-spacing:.16em}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}
+.delay1{transition-delay:.12s}.delay2{transition-delay:.24s}
+.petals{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}.petal{position:absolute;top:-30px;color:#d77c9f;opacity:.6;animation:fall linear forwards}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(600deg);opacity:0}}
+@media(min-width:620px){.grid{grid-template-columns:1fr 1fr}.card.wide{grid-column:span 2}.card.wide .art{height:230px}.hero p{font-size:19px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div><div class="petals" id="petals"></div>
+<nav><a href="#top">КРИСТИНА ✿</a><a href="#world">ЕЁ МИР</a><a href="#letter">ПОЗДРАВЛЕНИЕ</a></nav>
+<header class="hero" id="top">
+  <span class="ornament o1">✿</span><span class="ornament o2">♡</span><span class="ornament o3">✧</span><span class="ornament o4">❀</span>
+  <div class="hero-inner">
+    <div class="eyebrow">17 февраля · особенный день</div>
+    <h1>С днём<br><em>рождения,</em><br>Кристина</h1>
+    <p>Сегодня весь этот маленький мир создан для тебя. Здесь собраны детали, из которых складывается твоя неповторимая история.</p>
+    <a class="btn" href="#world">Открыть её мир <span>↓</span></a>
+  </div>
+  <div class="scroll-hint">ПРОКРУТИ ВНИЗ · ТЕБЯ ЖДЁТ НЕСКОЛЬКО СЮРПРИЗОВ</div>
+</header>
+
+<section id="world">
+ <div class="section-head reveal"><div class="kicker">Немного о тебе</div><h2>Мир, в котором<br>есть место всему</h2><p>Нежность и характер. Музыка и тишина. Улыбки, эмоции и маленькие увлечения, которые делают дни ярче.</p></div>
+ <div class="grid">
+  <article class="card reveal"><div class="art dark"><div class="symbol">♫</div></div><div class="card-content"><div class="card-tag">Твой звук</div><h3>Музыка Miyagi</h3><p>Пусть любимые треки звучат в нужный момент, помогают мечтать, отдыхать и проживать каждую эмоцию по-своему.</p></div></article>
+  <article class="card reveal delay1"><div class="art"><div class="symbol">🌹</div></div><div class="card-content"><div class="card-tag">Истории и чувства</div><h3>«Ветреный»</h3><p>Истории, в которых переплетаются любовь, испытания, сильные характеры и чувства, которые невозможно спрятать.</p></div></article>
+  <article class="card reveal"><div class="art dark"><div class="symbol">☾</div></div><div class="card-content"><div class="card-tag">Немного адреналина</div><h3>Мир хорроров</h3><p>«Паранормальное явление», «Мрачные небеса» и тот особенный азарт, когда страшно… но выключать фильм совсем не хочется.</p></div></article>
+  <article class="card reveal delay1"><div class="art gold"><div class="symbol">🎨</div></div><div class="card-content"><div class="card-tag">Твоё творчество</div><h3>Картины по номерам</h3><p>Шаг за шагом из множества маленьких деталей рождается целая картина. В этом есть своя магия — и частичка твоего терпения.</p></div></article>
+  <article class="card wide reveal"><div class="art"><div class="symbol">♡</div></div><div class="card-content"><div class="card-tag">Забота каждый день</div><h3>Медсестра</h3><p>Профессия, в которой важны внимательность, выдержка и человеческое участие. Пусть забота, которую ты даришь другим, возвращается к тебе теплом.</p></div></article>
+ </div>
+</section>
+
+<section>
+ <div class="section-head reveal"><div class="kicker">Твой характер</div><h2>Мягкость — не значит слабость</h2><p>В тебе удивительно сочетаются доброта и огонь. Ты можешь быть нежной, но если есть что сказать — молчать точно не станешь.</p></div>
+ <div class="quote reveal"><p>«Неудержимая. Искренняя. С характером. И именно этим — неповторимая».</p><span>Несколько слов о Кристине</span></div>
+ <div class="traits reveal"><span class="trait">Добрая</span><span class="trait">Упрямая</span><span class="trait">Пылкая</span><span class="trait">Смелая</span><span class="trait">Эмоциональная</span><span class="trait">Неудержимая</span></div>
+</section>
+
+<section class="box-section">
+ <div class="box-wrap">
+  <div class="section-head reveal"><div class="kicker">Твоя коллекция</div><h2>Маленькая коробка<br>большой индивидуальности</h2><p>Если бы твои любимые вещи, увлечения и черты характера можно было собрать в одном месте — получилось бы примерно так.</p></div>
+  <div class="tin reveal"><div class="tin-inner"><div class="tin-title">Для Кристины ♡</div><div class="tin-grid">
+   <div class="tin-item"><b>🎧</b><span>ЛЮБИМАЯ МУЗЫКА</span></div><div class="tin-item"><b>🌹</b><span>ТУРЕЦКИЕ ИСТОРИИ</span></div>
+   <div class="tin-item"><b>🌙</b><span>СТРАШНЫЕ ФИЛЬМЫ</span></div><div class="tin-item"><b>🎨</b><span>ТВОИ КАРТИНЫ</span></div>
+   <div class="tin-item"><b>🩺</b><span>ЗАБОТА И ДОБРОТА</span></div><div class="tin-item"><b>🔥</b><span>СИЛЬНЫЙ ХАРАКТЕР</span></div>
+   <div class="tin-item"><b>🌸</b><span>РОЗОВЫЙ МИР</span></div><div class="tin-item"><b><span class="flag"><i></i><i></i><i></i></span></b><span>РОССИЯ</span></div>
+  </div></div></div>
+ </div>
+</section>
+
+<section id="letter">
+ <div class="message reveal">
+  <div class="kicker" style="color:#e9a9c2">17 февраля</div>
+  <h2>С днём рождения! ♡</h2>
+  <p>Кристина, пусть в твоей жизни будет как можно больше поводов улыбаться, людей, рядом с которыми спокойно и тепло, и моментов, которые хочется запомнить.</p>
+  <p>Желаю тебе здоровья, душевного равновесия, исполнения желаний и смелости идти к тому, чего действительно хочется. Пусть работа приносит удовлетворение, увлечения — радость, а каждый новый год открывает что-то прекрасное.</p>
+  <p>Оставайся собой — доброй, яркой, эмоциональной и настоящей. Пусть твоя жизнь будет красивой историей, в которой впереди ещё много счастливых глав.</p>
+  <p style="font-size:25px;margin-top:25px">С теплом и самыми добрыми пожеланиями 🌷</p>
+ </div>
+</section>
+<footer>СОЗДАНО С ТЕПЛОМ · СПЕЦИАЛЬНО ДЛЯ КРИСТИНЫ <span style="font-size:16px">♡</span></footer>
+<script>
+const progress=document.getElementById('progress');
+function update(){const h=document.documentElement;progress.style.width=((h.scrollTop)/(h.scrollHeight-h.clientHeight)*100)+'%'}
+addEventListener('scroll',update,{passive:true});update();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.13});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const petals=document.getElementById('petals');
+function petal(){const p=document.createElement('span');p.className='petal';p.textContent=Math.random()>.5?'✿':'♡';p.style.left=Math.random()*100+'vw';p.style.fontSize=(10+Math.random()*14)+'px';p.style.setProperty('--drift',(Math.random()*130-65)+'px');p.style.animationDuration=(8+Math.random()*7)+'s';petals.appendChild(p);setTimeout(()=>p.remove(),16000)}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(petal,1400)}
+</script>
+</body></html>
