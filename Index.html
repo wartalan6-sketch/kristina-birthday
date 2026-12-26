@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160f20">
+<title>С Новым годом, Кристина ✨</title>
+<style>
+:root{--pink:#f4b8d0;--rose:#d77fa7;--cream:#fff4f0;--gold:#e9c98d;--ink:#160f20;--muted:#c9b8c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 15% 10%,#59304a55,transparent 38%),radial-gradient(ellipse at 85% 70%,#243a4d55,transparent 42%),linear-gradient(180deg,#160f20,#211626 48%,#120e19)}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}.flake{position:absolute;top:-20px;color:#fff;opacity:.75;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+main{position:relative;z-index:1}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:70px 22px 55px;position:relative}
+.hero-inner{max-width:850px}.eyebrow{color:var(--gold);letter-spacing:.28em;text-transform:uppercase;font:11px Arial,sans-serif;margin-bottom:28px}
+h1{font-weight:400;font-size:clamp(48px,10vw,100px);line-height:.98;margin:0;color:#fff0f5;text-shadow:0 8px 45px #e58db755}
+h1 span{display:block;color:var(--pink);font-style:italic;margin-top:12px}
+.hero p{font-size:clamp(16px,3vw,21px);line-height:1.7;color:#e7d9e2;max-width:610px;margin:30px auto}
+.date{font:12px Arial,sans-serif;letter-spacing:.24em;color:#d9b8c9;margin-top:35px}
+.cta{display:inline-block;margin-top:16px;padding:14px 25px;border:1px solid #e9c98d99;border-radius:40px;color:#fff2e7;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.12em;transition:.3s}
+.cta:hover{background:#e9c98d22;transform:translateY(-3px)}
+.scroll{position:absolute;bottom:24px;color:#bfaab9;font:10px Arial,sans-serif;letter-spacing:.25em}
+section{padding:95px 22px;max-width:1100px;margin:auto}.section-tag{color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;text-align:center}
+h2{text-align:center;font-size:clamp(32px,6vw,54px);font-weight:400;margin:15px 0 18px;color:#fff0f5}
+.lead{text-align:center;color:#d8c7d2;max-width:690px;margin:0 auto 48px;line-height:1.8;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(145deg,#ffffff0d,#ffffff04);border:1px solid #f3c9dc26;border-radius:22px;padding:25px 22px;min-height:190px;backdrop-filter:blur(8px);transition:.35s}
+.card:hover{transform:translateY(-6px);border-color:#e9c98d88;background:#ffffff12}
+.icon{font-size:30px;margin-bottom:16px}.card h3{font-weight:400;font-size:22px;margin:0 0 10px;color:var(--pink)}.card p{color:#d6c7d1;line-height:1.65;font-size:14px;margin:0}
+.traits{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+.trait{border:1px solid #e9c98d55;border-radius:30px;padding:10px 17px;color:#f2d8e5;font:12px Arial,sans-serif;letter-spacing:.04em}
+.box-scene{max-width:850px;margin:0 auto;border:1px solid #e9c98d55;border-radius:28px;padding:clamp(24px,5vw,48px);background:linear-gradient(145deg,#342137dd,#1c1828ee);box-shadow:0 25px 80px #0005}
+.box-top{text-align:center;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase}
+.box-title{text-align:center;font-size:clamp(28px,5vw,42px);font-style:italic;margin:13px 0 8px;color:#ffeaf2}
+.box-sub{text-align:center;color:#cdbbc8;font-size:14px;margin-bottom:30px}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.item{border-radius:18px;padding:20px 12px;text-align:center;background:#ffffff0a;border:1px solid #ffffff12;min-height:145px}
+.item .symbol{font-size:32px;display:block;margin-bottom:12px}.item b{display:block;color:var(--pink);font-weight:400;font-size:17px;margin-bottom:6px}.item small{display:block;color:#c9b8c8;font:11px/1.5 Arial,sans-serif}
+.flag{display:inline-flex;flex-direction:column;width:25px;height:17px;vertical-align:middle;margin-left:5px;border-radius:2px;overflow:hidden}.flag i{height:33.33%;display:block}.flag i:nth-child(1){background:#fff}.flag i:nth-child(2){background:#2447a8}.flag i:nth-child(3){background:#d52b1e}
+.wish{max-width:760px;margin:auto;text-align:center;padding:48px 30px;border-top:1px solid #e9c98d55;border-bottom:1px solid #e9c98d55}
+.wish p{font-size:clamp(17px,3vw,21px);line-height:1.9;color:#eadde5}.signature{font-style:italic;color:var(--pink);font-size:27px;margin-top:25px}
+footer{text-align:center;padding:35px 20px 55px;color:#9f8d9e;font:10px Arial,sans-serif;letter-spacing:.17em}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}.items{grid-template-columns:repeat(2,1fr)}section{padding:75px 18px}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.card{min-height:0}.item{min-height:130px}.hero{padding-top:55px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flake{display:none}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div id="snow" aria-hidden="true"></div>
+<main>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">Зимняя история · 2027</div>
+  <h1>С Новым годом,<span>Кристина</span></h1>
+  <p>Пусть за порогом останется всё тяжёлое, а впереди будет год, в котором найдётся место для радости, смелых желаний и маленьких чудес.</p>
+  <a class="cta" href="#her-world">ОТКРЫТЬ ЕЁ МИР ↓</a>
+  <div class="date">С ТЕПЛОМ И САМЫМИ ДОБРЫМИ ПОЖЕЛАНИЯМИ</div>
+ </div>
+ <div class="scroll">ПРОКРУТИ ВНИЗ</div>
+</header>
+
+<section id="her-world">
+ <div class="section-tag reveal">Её маленькая вселенная</div>
+ <h2 class="reveal">То, что делает её — ею</h2>
+ <p class="lead reveal">У каждого человека есть свой мир: любимые истории, музыка, увлечения и детали характера. Вот несколько его важных частей.</p>
+ <div class="grid">
+  <article class="card reveal"><div class="icon">🎧</div><h3>Музыка</h3><p>Miyagi — музыка, которая сопровождает настроение и находит нужные слова без лишних объяснений.</p></article>
+  <article class="card reveal"><div class="icon">🌬️</div><h3>«Ветреный»</h3><p>Турецкие сериалы и особенно любимая история «Ветреный» — мир сильных чувств и непростых судеб.</p></article>
+  <article class="card reveal"><div class="icon">🎬</div><h3>Тайна и страх</h3><p>Ужасы, загадки и атмосферные истории — от «Мрачных небес» до «Паранормального явления».</p></article>
+  <article class="card reveal"><div class="icon">🎨</div><h3>Творчество</h3><p>Картины по номерам — терпение, внимание к деталям и удовольствие от того, как постепенно рождается красота.</p></article>
+  <article class="card reveal"><div class="icon">🩺</div><h3>Забота</h3><p>Работа медсестрой — дело, в котором нужны выдержка, ответственность и человеческое участие.</p></article>
+  <article class="card reveal"><div class="icon">🌹</div><h3>Свой характер</h3><p>Добрая, упрямая, темпераментная, острая на язык и неудержимая. В ней точно не бывает недостатка энергии.</p></article>
+ </div>
+ <div class="traits reveal"><span class="trait">Доброе сердце</span><span class="trait">Сильный характер</span><span class="trait">Пылкий темперамент</span><span class="trait">Смелость быть собой</span><span class="trait">Неудержимость</span></div>
+</section>
+
+<section>
+ <div class="section-tag reveal">Особенная коллекция</div>
+ <h2 class="reveal">Её коробка</h2>
+ <p class="lead reveal">Небольшая коллекция символов, собранная из того, что ей нравится и что отражает её характер.</p>
+ <div class="box-scene reveal">
+  <div class="box-top">Лимитированная коллекция · для Кристины</div>
+  <div class="box-title">Kristina — one of a kind</div>
+  <div class="box-sub">Нежность с характером <span class="flag" aria-label="Флаг России"><i></i><i></i><i></i></span></div>
+  <div class="items">
+   <div class="item"><span class="symbol">🎧</span><b>Miyagi</b><small>Музыка и настроение</small></div>
+   <div class="item"><span class="symbol">🌬️</span><b>«Ветреный»</b><small>Любимая история</small></div>
+   <div class="item"><span class="symbol">👻</span><b>Ужасы</b><small>Мрачные небеса · Паранормальное явление</small></div>
+   <div class="item"><span class="symbol">🎨</span><b>Картина</b><small>Творчество и вдохновение</small></div>
+   <div class="item"><span class="symbol">🩺</span><b>Медсестра</b><small>Забота и сила духа</small></div>
+   <div class="item"><span class="symbol">🌸</span><b>Характер</b><small>Нежность, упрямство и огонь</small></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="section-tag reveal">Пожелание в новом году</div>
+ <h2 class="reveal">Пусть 2027 будет твоим</h2>
+ <div class="wish reveal">
+  <p>Кристина, пусть новый год принесёт тебе больше поводов улыбаться и меньше причин переживать. Пусть рядом будут люди, с которыми спокойно и легко, мечты перестают откладываться на потом, а каждый новый день приносит что-то хорошее.</p>
+  <p>Желаю тебе крепкого здоровья, душевного тепла, вдохновения, приятных неожиданностей и сил на всё, что действительно важно. Не теряй свою искренность, доброту и тот самый характер, благодаря которому тебя невозможно спутать ни с кем другим.</p>
+  <p>Пусть в жизни будет больше света, любви, смеха и моментов, которые захочется сохранить в памяти.</p>
+  <div class="signature">С Новым годом! ✨</div>
+ </div>
+</section>
+<footer>СОЗДАНО С ТЕПЛОМ · ДЛЯ КРИСТИНЫ · 2027</footer>
+</main>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<38;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.5?'❄':'✦';f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*12)+'px';f.style.animationDuration=(9+Math.random()*14)+'s';f.style.animationDelay=(-Math.random()*20)+'s';f.style.setProperty('--drift',(Math.random()*100-50)+'px');snow.appendChild(f)}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
